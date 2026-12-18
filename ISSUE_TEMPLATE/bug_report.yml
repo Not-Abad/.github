@@ -1,0 +1,59 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in the project.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this issue. Please check that no similar Issue already exists, and **do not include passwords, tokens, `.env` files, or personal email addresses**.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Clearly and concisely explain what went wrong.
+      placeholder: Running X causes Y instead of Z.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: List the exact steps to reproduce the issue.
+      value: |
+        1. Go to '...'
+        2. Run / open '...'
+        3. Observe the error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What should have happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system and relevant versions (compiler, Python, engine, etc.).
+      placeholder: |
+        - OS: Linux / Windows / macOS
+        - Project version / commit:
+        - Dependencies or tools:
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Terminal Output, Logs, or Screenshots
+      description: Paste the error output (without sensitive paths or credentials) or drag screenshots here.
+      render: shell
+    validations:
+      required: false
